@@ -39,4 +39,5 @@ My solutions to common data structures and algorithms problems, coding exercises
 | Strings | Pangram | General Practice | ✅ |
 | Strings | Pangrammatic Lipogram | General Practice | ✅ |
 | Strings | Snowball String | General Practice | ✅ |
+| Strings | Maximize Sum of Squares of Digits (LeetCode 3723) | LeetCode | ✅ |
 | HashMap | Frequency of IDs | General Practice | ✅ |
