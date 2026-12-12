@@ -48,6 +48,7 @@ My solutions to common data structures and algorithms problems, coding exercises
 |---|---|---|---|---|
 | 1 | Two Sum | Easy | Arrays / HashMap | ✅ |
 | 4 | Median of Two Sorted Arrays | Hard | Binary Search / Arrays | ✅ |
+| 49 | Group Anagrams | Medium | Collection Frameworks | ✅ |
 | 141 | Linked List Cycle | Easy | Linked List | ✅ |
 | 234 | Palindrome Linked List | Easy | Linked List | ✅ |
 | 242 | Valid Anagram | Easy | HashMap / Strings | ✅ |
