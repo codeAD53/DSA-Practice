@@ -41,3 +41,20 @@ My solutions to common data structures and algorithms problems, coding exercises
 | Strings | Snowball String | General Practice | ✅ |
 | Strings | Maximize Sum of Squares of Digits (LeetCode 3723) | LeetCode | ✅ |
 | HashMap | Frequency of IDs | General Practice | ✅ |
+
+## Solved LeetCode Problems
+
+| # | Problem | Difficulty | Topic | Status |
+|---|---|---|---|---|
+| 1 | Two Sum | Easy | Arrays / HashMap | ✅ |
+| 4 | Median of Two Sorted Arrays | Hard | Binary Search / Arrays | ✅ |
+| 141 | Linked List Cycle | Easy | Linked List | ✅ |
+| 234 | Palindrome Linked List | Easy | Linked List | ✅ |
+| 242 | Valid Anagram | Easy | HashMap / Strings | ✅ |
+| 463 | Island Perimeter | Easy | Arrays | ✅ |
+| 682 | Baseball Game | Easy | Stack | ✅ |
+| 876 | Middle of the Linked List | Easy | Linked List | ✅ |
+| 1290 | Convert Binary Number in a Linked List to Integer | Easy | Linked List | ✅ |
+| 2130 | Maximum Twin Sum of a Linked List | Medium | Linked List | ✅ |
+| 3723 | Maximize Sum of Squares of Digits | Medium | Strings / Greedy | ✅ |
+
