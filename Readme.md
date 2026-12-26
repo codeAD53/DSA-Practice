@@ -42,7 +42,7 @@ My solutions to common data structures and algorithms problems, coding exercises
 | Strings | Maximize Sum of Squares of Digits (LeetCode 3723) | LeetCode | ✅ |
 | HashMap | Frequency of IDs | General Practice | ✅ |
 | Tree | LCM of 2 Trees | General Practice | ✅ |
-
+| Tree | Maximum loot on a tree | General Practice | ✅ |
 
 
 ## Solved LeetCode Problems
