@@ -43,6 +43,11 @@ My solutions to common data structures and algorithms problems, coding exercises
 | HashMap | Frequency of IDs | General Practice | ✅ |
 | Tree | LCM of 2 Trees | General Practice | ✅ |
 | Tree | Maximum loot on a tree | General Practice | ✅ |
+| Graph | Cheapest Flights within K Stops | General Practice | ✅ |
+| Graph | Shortest Path in Grid with Obstacle Elimination | General Practice | ✅ |
+| DP | Minimum Insertions to Form a Palindrome | General Practice | ✅ |
+| Montonic deque | Sliding Window Maximum | General Practice | ✅ |
+
 
 
 ## Solved LeetCode Problems
